@@ -27,7 +27,10 @@ import tempfile
 urllib3.disable_warnings(InsecureRequestWarning)
 
 tmpdir = tempfile.gettempdir()
-path = pathlib.Path(__file__).parent
+# Store the database in a writable per-user directory so the tool works both
+# when run from the repo and when installed system-wide (e.g. /usr/bin/creds).
+path = Path.home() / ".local" / "share" / "defaultcreds-cheat-sheet"
+path.mkdir(parents=True, exist_ok=True)
 db = TinyDB(f"{path}/DefaultCreds_db.json",storage=CachingMiddleware(JSONStorage))
 DefaultCreds_CSV_FILE = "https://raw.githubusercontent.com/ihebski/DefaultCreds-cheat-sheet/main/DefaultCreds-Cheat-Sheet.csv"
 
