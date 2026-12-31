@@ -800,6 +800,8 @@ Dell,<blank>,nz0u4bbe
 DELL IDARC (web),root,calvin
 Dell iDRAC (IPMI),root,calvin
 Dell iDRAC (web),root,calvin
+Dell iDRAC (web),admin,calvin
+Dell iDRAC (web),admin,root
 Dell,rapport,r@p8p0r+
 Dell,root,calvin
 Dell,root,wyse
@@ -1601,6 +1603,7 @@ Jeedom,jeedom,Mjeedom96
 Jeedom,root,Mjeedom96
 Jellyfin (web),admin,<blank>
 Jenkins (web),<blank>,<blank>
+Jenkins,admin,password
 Jetform,Jetform,<blank>
 JetWay,<blank>,spooml
 JFrog,admin,password
@@ -1882,6 +1885,8 @@ MikroTik,admin,<blank>
 MikroTik RouterOS,admin,<blank>
 Milan,root,root
 MinIO,minioadmin,minioadmin
+MinIO,root,minio
+MinIO,root,minioadmin
 Minolta PagrPro,<blank>,sysadm
 Minolta QMS,admin,<blank>
 Minolta QMS,operator,<blank>
@@ -1939,6 +1944,7 @@ Muze,admin,muze
 MyioSoft,demo,demo
 MySQL,admin@example.com,admin
 MySQL,root,<blank>
+MySQL,sa,<blank>
 MySQL (ssh),root,root
 MySQL,superdba,admin
 N-Able N-Central,productadmin@n-able.com,ManageAllTheThings0!
@@ -1964,6 +1970,7 @@ NEO Series (SnapHQ),guest,std001
 Nessus,admin,admin123
 NetApp,admin,admin123
 NetApp,admin,NetCache
+NetApp Active IQ,umadmin,admin 
 NetApp ONTAP,admin,netapp!123
 NetApp ONTAP System Manager,admin,admin123
 Netasq,admin,admin
@@ -3107,6 +3114,8 @@ Solr,solr,SolrRocks
 Solution 6,aaa,often blank
 Solwise,root,same as webui pwd
 SonarQube (web),admin,admin
+Sonatype Nexus,admin,admin123
+Sonatype Nexus,nexus,nexus
 SonicWALL,admin,password
 Sonic-X,root,admin
 Sonus,admin,Sonus12345
@@ -3540,6 +3549,8 @@ Visual Networks,admin,visual
 Vivotek (IP camera),root,<blank>
 Vivotek (IP-cam),root,<blank>
 VMware ESXi (web),root,vmware
+VMware ESXi,root,PASSW0RD
+VMware ESXi,root,P@ssw0rd
 vnc (vnc),<blank>,1234
 vnc (vnc),<blank>,123456
 vnc (vnc),<blank>,1988
@@ -3605,6 +3616,10 @@ Watchguard,<blank>,wg
 WatchGuard,<blank>,wg
 WatchGuard,status,readonly
 Watchguard,user,pass
+Wazuh,admin,admin
+Wazuh,admin,Secr3tP4ssw*rd
+Wazuh,wazuh-user,wazuh
+Wazuh,wazuh-wui,wazuh-wui
 W-Box (Hikvision OEM old) (IP-cam),admin,wbox123
 W-Box (Hikvision OEM old) (IP camera),admin,wbox123
 W-Box (Sunell OEM new) (IP-cam),admin,admin
